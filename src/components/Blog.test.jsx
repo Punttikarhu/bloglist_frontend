@@ -1,6 +1,7 @@
 import React from 'react'
-import '@testing-library/jest-dom/extend-expect'
+import '@testing-library/jest-dom/vitest'
 import { render, cleanup, fireEvent } from '@testing-library/react'
+import { afterEach, expect, test, vi } from 'vitest'
 import Blog from './Blog'
 
 afterEach(cleanup)
@@ -31,7 +32,7 @@ test('After clicking shows title, author, url and likes', () => {
     likes: 10
   }
 
-  const mockHandler = jest.fn()
+  const mockHandler = vi.fn()
 
   const component = render (
     <Blog blog={blog} onClick={mockHandler} />

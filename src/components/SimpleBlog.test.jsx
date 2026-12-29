@@ -1,6 +1,7 @@
 import React from 'react'
-import '@testing-library/jest-dom/extend-expect'
+import '@testing-library/jest-dom/vitest'
 import { render, cleanup, fireEvent } from '@testing-library/react'
+import { afterEach, describe, expect, test, vi } from 'vitest'
 import SimpleBlog from './SimpleBlog'
 
 
@@ -48,7 +49,7 @@ describe('button:', () => {
   test('clicking like button twice calls event handler twice', () => {
     const blog = {}
 
-    const mockHandler = jest.fn()
+    const mockHandler = vi.fn()
 
     const { getByText } = render (
       <SimpleBlog blog={blog} onClick={mockHandler} />
