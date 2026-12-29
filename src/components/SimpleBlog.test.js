@@ -44,7 +44,7 @@ test('component renders likes', () => {
   expect(component.container).toHaveTextContent('10')
 })
 
-describe('button:', async () => {
+describe('button:', () => {
   test('clicking like button twice calls event handler twice', () => {
     const blog = {}
 
