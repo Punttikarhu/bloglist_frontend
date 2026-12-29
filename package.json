@@ -31,6 +31,9 @@
     ]
   },
   "proxy": "http://localhost:3003",
+  "overrides": {
+    "underscore": "1.13.8"
+  },
   "devDependencies": {
     "@testing-library/jest-dom": "^5.1.1",
     "@testing-library/react": "^9.4.1",
